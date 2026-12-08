@@ -1,0 +1,10 @@
+{
+  "name": "slack-webhook-oauth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Slack OAuth app that returns an incoming webhook URL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
