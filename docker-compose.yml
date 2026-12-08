@@ -3,7 +3,7 @@ services:
     build: .
     image: slack-webhook:latest
     container_name: slack-webhook
-    restart: unless-stopped
+    restart: always
     env_file:
       - .env
     environment:
