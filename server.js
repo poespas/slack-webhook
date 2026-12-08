@@ -69,6 +69,6 @@ const server = http.createServer(async (req, res) => {
   send(res, 404, 'Not found');
 });
 
-server.listen(Number(PORT), () => {
-  console.log(`Listening on :${PORT} (${BASE_URL})`);
+server.listen(Number(PORT), '0.0.0.0', () => {
+  console.log(`Listening on 0.0.0.0:${PORT} (${BASE_URL})`);
 });

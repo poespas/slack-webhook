@@ -1,0 +1,9 @@
+services:
+  slack-webhook:
+    build: .
+    image: slack-webhook:latest
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
