@@ -2,8 +2,16 @@ services:
   slack-webhook:
     build: .
     image: slack-webhook:latest
+    container_name: slack-webhook
     restart: unless-stopped
     env_file:
       - .env
-    ports:
-      - "3000:3000"
+    environment:
+      VIRTUAL_HOST: ${VIRTUAL_HOST:-slack.poespas.me}
+      VIRTUAL_PORT: "3000"
+    networks:
+      - nginx-proxy
+
+networks:
+  nginx-proxy:
+    external: true
